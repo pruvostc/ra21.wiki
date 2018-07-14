@@ -1,8 +1,78 @@
+Welcome to RA21 !!
 # Resources Access for the 21st Century (RA21)
 
 ## Background
 Publishers, libraries, and consumers have all come to the understanding that authorizing access to content based on IP address no longer works in today’s distributed world. The RA21 project hopes to resolve some of the  fundamental issues that create barriers to moving to federated identity in place of IP address authentication by looking at some of the products and services available in the identity discovery space today, and determining best practice for future implementations going forward. ([read the full story on RA21.org...](http://ra21.org))
 ## Overview
-The code in this repository focuses on "RA21 - P3W (Privacy Preserving Persistent WAYF)". Typically it is about remembering your institution (WAYF:Where Are You From?) and providing a mechanism for each of the participating websites to discover that information.
+The code in this repository focuses on "RA21 - P3W (Privacy Preserving Persistent WAYF: i.e. Where Are You From?)". Typically it is about remembering your institution and providing a mechanism for each of the participating websites to discover that institution.
 
-more soon...
+This project contains:
+1. A demo HTML page demonstrating how to integrate with the central storage system
+1. The 'Zoid Component' which can be invoked for display in the HTML page which needs to highlight the remembered institution to its user.
+
+### Sample HTML (main page - index.html) to integrate with the zoid component using an iframe:
+```
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>L2 Prototype RA21</title>
+  </head>
+  <body> 
+		<div>Hello world of RA21</div>
+		<div><iframe frameborder="0" scrolling="no" id="componentframe" src="frame.html"></iframe></div>
+  </body>
+</html>
+``` 
+### Sample HTML (thr iframe source file - frame.html) to integrate with the zoid component:
+```
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-material-design/4.0.2/bootstrap-material-design.css" />
+    <link rel="stylesheet" href="index.css" />
+    <script src="zoid.min.js"></script>
+    
+    <!-- Below is the location of the findinstitution.js script, which is part of the zoid component.
+    This could be located anywhere, but maybe is best fetched from the location of the component itself defined under  
+    the 'env:' definition which is linked to the url where to load the component from. This would avoid confusions.-->
+    <script src="http://crispy-snippets.appspot.com/ra21/z-component/js/findinstitution.js"></script>
+</head>
+<body>
+    <div id="container"></div>
+    <div id="result"></div>
+    <script>
+        // Render the component
+        MyFindInstitutionComponent.render({
+
+        	// environment where to load the component from (current options are 'local' or 'live')
+        	env: 'test',
+        	
+            // discovery service URL
+            dsURL: 'https://nightly.pyff.io/role/idp.ds?entityID=https%3A%2F%2Fsciencedirect-ra21.mnt.se%2Fshibboleth&return=https%3A%2F%2Fsciencedirect-ra21.mnt.se%2FShibboleth.sso%2FLogin%3FSAMLDS%3D1%26target%3Dss%253Amem%253A7ca61fa0f0474f244edb76d6ebbccbcdee4e0b81b492791f721ce8b26804fc70',
+            // application return URL
+            returnURL: 'http://www.sciencedirect.com',
+            // colour of the button
+            //boxColor: '#3cba54',
+            boxColor: 'blue', // default
+            // Default institutionalIcon
+            DefaultInstIcon: '../images/panth2.png',
+            // Default Text to show when nothing is found in the local storage
+            DefaultText: 'Check Access2',
+            
+            // action when the button 'institution name' is clicked
+            onInstitutionClicked: function(entityID) {
+                console.log('User selected entityID:', entityID);
+                if (entityID != "") {
+                	//document.querySelector('#result').innerText = entityID + ' Selected!';
+                	window.top.location.href = getWayfLessUrl(entityID);
+                } else {
+                	// default to visiting the discovery service 'Check Access'
+                	// document.querySelector('#result').innerText = 'Visit the discovery service!';
+                	window.top.location.href = getWayfLessUrl(entityID);
+                }
+            }
+        
+        }, '#container');
+    </script>
+</body>
+```
+
