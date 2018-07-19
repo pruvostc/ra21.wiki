@@ -23,7 +23,7 @@ This project contains:
   </body>
 </html>
 ``` 
-### Sample HTML (thr iframe source file - frame.html) to integrate with the zoid component:
+### Sample HTML (the iframe source file - frame.html) to integrate with the zoid component:
 ```
 <!DOCTYPE html>
 <head>
