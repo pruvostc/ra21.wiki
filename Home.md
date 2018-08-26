@@ -1,4 +1,4 @@
-Welcome to RA21 !!
+Welcome to
 # Resources Access for the 21st Century (RA21)
 ![RA21 - Resources Access for the 21st Century Image](https://github.com/pruvostc/ra21/blob/master/WebContent/L2prototype/images/ra21-img_3485.png)
 ## Background
