@@ -1,6 +1,6 @@
 Welcome to
-# Resources Access for the 21st Century (RA21)
-![RA21 - Resources Access for the 21st Century Image](https://github.com/pruvostc/ra21/blob/master/WebContent/L2prototype/images/ra21-img_3485.png)
+# Resource Access for the 21st Century (RA21)
+![RA21 - Resource Access for the 21st Century Image](https://github.com/pruvostc/ra21/blob/master/WebContent/L2prototype/images/ra21-img_3485.png)
 ## Background
 Publishers, libraries, and consumers have all come to the understanding that authorizing access to content based on IP address no longer works in today’s distributed world. The RA21 project hopes to resolve some of the  fundamental issues that create barriers to moving to federated identity in place of IP address authentication by looking at some of the products and services available in the identity discovery space today, and determining best practice for future implementations going forward. (<a href="http://ra21.org" target="blank">read the full story on RA21.org...</a>)
 ## Overview
