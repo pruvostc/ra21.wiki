@@ -6,7 +6,7 @@ Publishers, libraries, and consumers have all come to the understanding that aut
 ## Overview
 The code in this repository focuses on "RA21 - P3W (Privacy Preserving Persistent WAYF: i.e. Where Are You From?)". In brief, it is about remembering and preserving the institution the user last selected to sign-in, and providing a mechanism for each of the participating websites to discover that institution, so that the user journey on each of these site does not involve asking the user again and again to tell us what their institution is to sign-in through their federated institutional identity system to gain access to the content, a process which often is not obvious to the end-user.
 
-This project contains code for the 'Level 2 prototype':
+This project contains code for the '**Level 2 prototype**':
 1. A demo HTML page demonstrating how to integrate with the central storage system
 1. The 'Zoid Component' which can be invoked for display in the HTML page which needs to highlight the remembered institution to its user.
 
