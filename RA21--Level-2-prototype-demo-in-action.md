@@ -35,3 +35,6 @@ e.g. For Chrome: <a href="https://chrome.google.com/webstore/detail/html5-storag
 e.g. For Firefox: <a href="https://addons.mozilla.org/en-US/firefox/addon/cookie-quick-manager/">Cookie Quick Manager</a>
 
 If you have some Developer tools you are familiar with on your browser, you should be able to find the key in the local storage of your web browser and delete it in the domain you set it up. (you can read more about this <a href="https://www.ghacks.net/2015/02/05/how-to-clear-web-storage-in-your-browser-of-choice/">here...</a>)
+
+## 6. Recent developments
+Since it was made available, the initial proof of concept (the above prototype) has been taken further by the RA21 team and the most recent samples are available at [https://ra21.mnt.se/L2prototype/](https://ra21.mnt.se/L2prototype/)
