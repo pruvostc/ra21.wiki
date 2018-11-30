@@ -21,7 +21,7 @@ _(content of the bookmarklet)_
 
 `javascript:(function%28%29%7BlocalStorage.setItem%28%27pyff_discovery_choices%27%2C%27%5B%7B"last_refresh"%3A1543584799063%2C"last_use"%3A1543584799063%2C"use_count"%3A1%2C"entity"%3A%7B"entity_icon"%3Anull%2C"descr"%3A"RA21%20Elsevier%20OpenAthens"%2C"title"%3A"RA21%20Elsevier%20OpenAthens"%2C"geo"%3A%7B"lat"%3A"7.79096639999999"%2C"long"%3A"-122.394737"%7D%2C"auth"%3A"saml"%2C"scope"%3A"2424553.elsevier.com%2C12754932.elsevier.com%2C70198047.elsevier.com"%2C"entityID"%3A"https%3A%2F%2Fidp.elsevier.com%2Fopenathens"%2C"type"%3A"idp"%2C"hidden"%3A"false"%2C"entity_id"%3A"https%3A%2F%2Fidp.elsevier.com%2Fopenathens"%7D%7D%5D%27%29%3B%7D) ()`
 ***
-## 4. Reloading to check that the remember institution in another domain is found:
+## 4. Reloading to check that the remembered institution in another domain is found:
 Simply reload the index.html file loaded in your browser in step 2 above. You should then see the remembered institution in the button and be able to sign-in straight via this institution.
 ![RA21 - Level2 institution set Image](https://github.com/pruvostc/ra21/blob/master/resources/InstSet.png)
 
