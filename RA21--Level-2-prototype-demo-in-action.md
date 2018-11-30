@@ -1,4 +1,4 @@
-# RA21 - Level 2 prototype demo in action
+
 
 ## 1. Download the HTML sample for the Client:
 <a href="https://github.com/pruvostc/ra21/blob/master/resources/L2prototype.zip">[RA21 - Level2 client sample]</a>
