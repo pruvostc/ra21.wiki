@@ -1,4 +1,3 @@
-# RA21 Level 1 prototype demo
 
 ## Try it:
 To implement Level 1 the following code sample can be used. A full demo is available at [http://crispy-snippets.appspot.com/ra21/](http://crispy-snippets.appspot.com/ra21/).
