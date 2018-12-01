@@ -1,7 +1,7 @@
 
 ## Try it:
 To implement Level 1 the following code sample can be used. A full demo is available at [http://crispy-snippets.appspot.com/ra21/](http://crispy-snippets.appspot.com/ra21/).
-Note: You will need to visit the [Discovery Service demo](https://nightly.pyff.io/role/idp.ds?entityID=https%3A%2F%2Fsciencedirect-ra21.mnt.se%2Fshibboleth&return=https%3A%2F%2Fsciencedirect-ra21.mnt.se%2FShibboleth.sso%2FLogin%3FSAMLDS%3D1%26target%3Dss%253Amem%253A7ca61fa0f0474f244edb76d6ebbccbcdee4e0b81b492791f721ce8b26804fc70) to setup some initial institution in order for it to appear in the Level 1 prototype.
+Note: You will need to visit the [Discovery Service demo](https://nightly.pyff.io/role/idp.ds?entityID=https%3A%2F%2Fsciencedirect-ra21.mnt.se%2Fshibboleth&return=https%3A%2F%2Fsciencedirect-ra21.mnt.se%2FShibboleth.sso%2FLogin%3FSAMLDS%3D1%26target%3Dss%253Amem%253A7ca61fa0f0474f244edb76d6ebbccbcdee4e0b81b492791f721ce8b26804fc70) to setup some initial institution in order for it to appear in the Level 1 prototype demo.
 
 ## code sample:
 
