@@ -8,7 +8,7 @@ The code in this repository focuses on "RA21 - P3W (Privacy Preserving Persisten
 
 This project contains code for the '**Level 2 prototype**':
 1. A demo HTML page demonstrating how to integrate with the central storage system
-1. The 'Zoid Component'++ which can be invoked for display in the HTML page which needs to highlight the remembered institution to its user.
+1. The 'Zoid Component'++ which can be invoked for display in the HTML page and highlights the remembered institution to the user.
 
 ### Sample HTML (main page - index.html) to integrate with the zoid component using an iframe:
 ```
