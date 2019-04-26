@@ -12,7 +12,7 @@
 
 ## 3. Simulating setting up an institution in another domain:
 For this, you will need to store information corresponding to an institution in an external domain where the Level 2 prototype component has been deployed. The downloadable prototype works with the appspot.com domain. So, you will need to run the bookmarklet below on a page in that domain.
-1. first install the <a href="https://bookmarkify.it/12015" target="_Blank">bookmarklet<a>
+1. first install the <a href="https://bookmarkify.it/12015" target="_Blank">bookmarklet<a> (Below)
 1. second visit my page on <a href="http://crispy-snippets.appspot.com">crispy-snippets.appspot.com</a> for example (this is where I have hosted the z-component that facilitates exchanging cross-domain information)
 1. finally run the bookmarklet when you are on my page or any page in the appspot.com domain. (This will setup 'Elsevier OpenAthens' as the remembered institution in the appspot.com domain)
 
